@@ -10,7 +10,7 @@ Java·Spring 백엔드와 Python 머신러닝·딥러닝을 함께 다루는 **�
 - **AI / Data**: Python, PyTorch, YOLO, PaddleOCR, BERT, scikit-learn, Stable-Baselines3 (PPO·DQN), Gymnasium, FastAPI
 - **Frontend**: Vue, HTML/CSS, JavaScript
 - **Mobile**: Kotlin (Android, Room)
-- **Tools**: Git, GitHub Actions
+- **Tools**: Git, GitHub Actions, AWS (S3·IAM·EC2), CVAT, Claude Code·Cursor
 
 ### 📌 대표 프로젝트
 | 프로젝트 | 내용 | 역할 |
@@ -20,17 +20,25 @@ Java·Spring 백엔드와 Python 머신러닝·딥러닝을 함께 다루는 **�
 | [주차 대수 예측](https://github.com/DongHyun0521/MBC_final_project_parking_prediction) | 날씨·대기질·공휴일·예약 데이터로 병원 주차 수요를 초단기~중기 예측 | 데이터 수집·모델링·API |
 | [서울에스병원 종합 시스템](https://github.com/DongHyun0521/MBC_middle_project) | OCR 입·출차와 예약·민원 관리를 묶은 스마트 병원 웹 (Spring + Vue) | 팀장, DB 설계·백엔드 통합 |
 | [실내 정찰 드론 강화학습](https://github.com/DongHyun0521/cqb-recon-drone-rl) | 부분 관측·움직이는 적이 있는 Gymnasium 환경을 직접 설계하고 PPO·DQN 비교 (PPO 성공률 81.0%) | 개인 프로젝트 |
+| [운동화 파손 분석기](https://github.com/DongHyun0521/mendii_shoes_20261014_0900) | AI온캠퍼스인턴십(멘디): 수선 사진으로 YOLO 학습, FastAPI 서버와 웹 화면 연결 (mAP50 12.9% → 33.1%) | 개인 과제 |
 | [혐오 표현 분류](https://github.com/DongHyun0521/Natural_Language_Processing_Final_Project) | KcBERT 파인튜닝으로 혐오·욕설 탐지 후 GPT로 순화 | 개인 프로젝트 |
 
 ### 🗂 그 밖의 프로젝트
 - [Android 가계부](https://github.com/DongHyun0521/androidProgrammingFinalProject): Kotlin, Room, Jetpack Navigation
 - [소나 신호 기뢰·암석 분류](https://github.com/DongHyun0521/MachineLearning): Random Forest, 테스트 정확도 95.24%
 - 게시판 구조 실습: [JSP Model 1](https://github.com/DongHyun0521/JSPModelOne) → [JSP Model 2](https://github.com/DongHyun0521/JSPModelTwo) → [Spring MVC](https://github.com/DongHyun0521/SpringSample4) → [Spring 회원·게시판 사이트](https://github.com/DongHyun0521/ProjectSample)
-- [Java 콘솔 가계부](https://github.com/DongHyun0521/AccountBook): DAO/DTO, 파일 저장
+- [Java 콘솔 가계부](https://github.com/DongHyun0521/AccountBook) · [전화번호부](https://github.com/DongHyun0521/AddressBook): DAO/DTO, 파일 저장
+- [Bootstrap 웹페이지](https://github.com/DongHyun0521/homepage): HTML/CSS/JavaScript ([사이트 보기](https://donghyun0521.github.io/homepage/))
+
+### 🏢 활동
+- **멘디 AI온캠퍼스인턴십** (2026.10 ~ 11) · 서버 담당: AWS S3·IAM 원본 저장소와 EC2 위 CVAT 라벨링 서버를 구축·운영해 인턴 13명이 수선 사진 2만여 장을 라벨링 (Claude Code 활용)
+- **로봇개 자율 순찰 산학협력프로젝트** (2026.09 ~ 12, 협력기업 스마트라이드) · 3인 팀장: Unitree Go2 · ROS 2 기반 순찰·사람 추적 시스템, 기획·오류 수정·맵 확보·문서·발표 담당
 
 ### 🎓 교육
 - 한성대학교 재학
 - [에스트래픽] 스마트 모빌리티 DX Academy (KDT, 2025.11 ~ 2026.05, 1000시간)
+- AI 엔지니어 입문, 데이터 가공부터 AICE 자격 취득까지 (데이원컴퍼니, 2026.07 ~ 08)
+- Python을 이용한 빅데이터 분석 및 시각화 (한국생산성본부, 2026.11)
 
 ### 📫 연락처
 - Email: dhlim19@gmail.com
