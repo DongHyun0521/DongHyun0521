@@ -10,6 +10,7 @@ Java·Spring 백엔드와 Python 머신러닝·딥러닝을 함께 다루는 **�
 - **AI / Data**: Python, PyTorch, YOLO, PaddleOCR, BERT, scikit-learn, Stable-Baselines3 (PPO·DQN), Gymnasium, FastAPI
 - **Frontend**: Vue, HTML/CSS, JavaScript
 - **Mobile**: Kotlin (Android, Room)
+- **Embedded**: C, Arduino, Raspberry Pi, TensorFlow Lite, OpenCV
 - **Tools**: Git, GitHub Actions, AWS (S3·IAM·EC2), CVAT, Claude Code·Cursor
 
 ### 📌 대표 프로젝트
@@ -20,10 +21,14 @@ Java·Spring 백엔드와 Python 머신러닝·딥러닝을 함께 다루는 **�
 | [주차 대수 예측](https://github.com/DongHyun0521/MBC_final_project_parking_prediction) | 날씨·대기질·공휴일·예약 데이터로 병원 주차 수요를 초단기~중기 예측 | 데이터 수집·모델링·API |
 | [서울에스병원 종합 시스템](https://github.com/DongHyun0521/MBC_middle_project) | OCR 입·출차와 예약·민원 관리를 묶은 스마트 병원 웹 (Spring + Vue) | 팀장, DB 설계·백엔드 통합 |
 | [실내 정찰 드론 강화학습](https://github.com/DongHyun0521/cqb-recon-drone-rl) | 부분 관측·움직이는 적이 있는 Gymnasium 환경을 직접 설계하고 PPO·DQN 비교 (PPO 성공률 81.0%) | 개인 프로젝트 |
+| [라즈베리파이 자율주행 자동차](https://github.com/DongHyun0521/rpi-selfdriving-car) | CNN 행동 모사 주행 + HSV 마스킹 이중 CNN으로 신호등·방향 표지판 인식, 8개 팀 중 공통미션 1위 | 팀장, 하드웨어 전반 |
 | [운동화 파손 분석기](https://github.com/DongHyun0521/mendii_shoes_20261014_0900) | AI온캠퍼스인턴십(멘디): 수선 사진으로 YOLO 학습, FastAPI 서버와 웹 화면 연결 (mAP50 12.9% → 33.1%) | 개인 과제 |
 | [혐오 표현 분류](https://github.com/DongHyun0521/Natural_Language_Processing_Final_Project) | KcBERT 파인튜닝으로 혐오·욕설 탐지 후 GPT로 순화 | 개인 프로젝트 |
+| [룩핀 쇼핑몰 DB 설계](https://github.com/DongHyun0521/lookpin-db-design) | 회원·상품·결산·커뮤니티 50개 테이블을 설계하고 PostgreSQL에서 실행·검증 | 팀장, 회원 서브시스템(16개 테이블) |
 
 ### 🗂 그 밖의 프로젝트
+- [C 알고리즘](https://github.com/DongHyun0521/algorithms-in-c): 최소 신장 트리(Kruskal·Prim), 정렬 9종, 허프만 코드. 과제 코드의 버그를 고치고 자체 검사·GitHub Actions 추가
+- [Arduino 위병소 모형](https://github.com/DongHyun0521/arduino-checkpoint-gate): 블루투스 앱 명령으로 LED·LCD·버저 제어, 버튼 인터럽트 차단기, 초음파·조도 센서, 3D 프린팅
 - [Android 가계부](https://github.com/DongHyun0521/androidProgrammingFinalProject): Kotlin, Room, Jetpack Navigation
 - [소나 신호 기뢰·암석 분류](https://github.com/DongHyun0521/MachineLearning): Random Forest, 테스트 정확도 95.24%
 - 게시판 구조 실습: [JSP Model 1](https://github.com/DongHyun0521/JSPModelOne) → [JSP Model 2](https://github.com/DongHyun0521/JSPModelTwo) → [Spring MVC](https://github.com/DongHyun0521/SpringSample4) → [Spring 회원·게시판 사이트](https://github.com/DongHyun0521/ProjectSample)
